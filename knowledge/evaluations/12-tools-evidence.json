@@ -1,0 +1,706 @@
+{
+  "headroom_default": [
+    {
+      "fixture": "logs",
+      "run": 1,
+      "before": 3027,
+      "after": 64,
+      "checks": [
+        true,
+        true
+      ],
+      "elapsed_ms": 6484.4,
+      "peak_RSS_MiB": 112.48
+    },
+    {
+      "fixture": "logs",
+      "run": 2,
+      "before": 3027,
+      "after": 64,
+      "checks": [
+        true,
+        true
+      ],
+      "elapsed_ms": 7.4,
+      "peak_RSS_MiB": 112.48
+    },
+    {
+      "fixture": "logs",
+      "run": 3,
+      "before": 3027,
+      "after": 64,
+      "checks": [
+        true,
+        true
+      ],
+      "elapsed_ms": 7.6,
+      "peak_RSS_MiB": 112.48
+    },
+    {
+      "fixture": "json",
+      "run": 1,
+      "before": 6019,
+      "after": 2431,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "elapsed_ms": 1044.8,
+      "peak_RSS_MiB": 137.14
+    },
+    {
+      "fixture": "json",
+      "run": 2,
+      "before": 6019,
+      "after": 2431,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "elapsed_ms": 7.9,
+      "peak_RSS_MiB": 137.14
+    },
+    {
+      "fixture": "json",
+      "run": 3,
+      "before": 6019,
+      "after": 2431,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "elapsed_ms": 2.2,
+      "peak_RSS_MiB": 137.14
+    },
+    {
+      "fixture": "prose",
+      "run": 1,
+      "before": 676,
+      "after": 676,
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "elapsed_ms": 43.5,
+      "peak_RSS_MiB": 138.02
+    },
+    {
+      "fixture": "prose",
+      "run": 2,
+      "before": 676,
+      "after": 676,
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "elapsed_ms": 0.8,
+      "peak_RSS_MiB": 138.02
+    },
+    {
+      "fixture": "prose",
+      "run": 3,
+      "before": 676,
+      "after": 676,
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "elapsed_ms": 0.6,
+      "peak_RSS_MiB": 138.02
+    }
+  ],
+  "headroom_verify_lossless": [
+    {
+      "fixture": "logs",
+      "run": 1,
+      "before": 3027,
+      "after": 3027,
+      "lossless": true,
+      "reverted": 1,
+      "checks": [
+        true,
+        true
+      ],
+      "elapsed_ms": 873.4,
+      "peak_RSS_MiB": 103.85
+    },
+    {
+      "fixture": "logs",
+      "run": 2,
+      "before": 3027,
+      "after": 3027,
+      "lossless": true,
+      "reverted": 1,
+      "checks": [
+        true,
+        true
+      ],
+      "elapsed_ms": 3.9,
+      "peak_RSS_MiB": 103.85
+    },
+    {
+      "fixture": "logs",
+      "run": 3,
+      "before": 3027,
+      "after": 3027,
+      "lossless": true,
+      "reverted": 1,
+      "checks": [
+        true,
+        true
+      ],
+      "elapsed_ms": 3,
+      "peak_RSS_MiB": 103.85
+    },
+    {
+      "fixture": "json",
+      "run": 1,
+      "before": 6019,
+      "after": 2431,
+      "lossless": true,
+      "reverted": 0,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "elapsed_ms": 787.7,
+      "peak_RSS_MiB": 135.4
+    },
+    {
+      "fixture": "json",
+      "run": 2,
+      "before": 6019,
+      "after": 2431,
+      "lossless": true,
+      "reverted": 0,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "elapsed_ms": 9.2,
+      "peak_RSS_MiB": 135.4
+    },
+    {
+      "fixture": "json",
+      "run": 3,
+      "before": 6019,
+      "after": 2431,
+      "lossless": true,
+      "reverted": 0,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "elapsed_ms": 5.2,
+      "peak_RSS_MiB": 135.4
+    },
+    {
+      "fixture": "prose",
+      "run": 1,
+      "before": 676,
+      "after": 676,
+      "lossless": true,
+      "reverted": 0,
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "elapsed_ms": 33,
+      "peak_RSS_MiB": 136.27
+    },
+    {
+      "fixture": "prose",
+      "run": 2,
+      "before": 676,
+      "after": 676,
+      "lossless": true,
+      "reverted": 0,
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "elapsed_ms": 0.9,
+      "peak_RSS_MiB": 136.27
+    },
+    {
+      "fixture": "prose",
+      "run": 3,
+      "before": 676,
+      "after": 676,
+      "lossless": true,
+      "reverted": 0,
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "elapsed_ms": 0.8,
+      "peak_RSS_MiB": 136.27
+    }
+  ],
+  "components": [
+    {
+      "tool": "VoiceStudio",
+      "fixture": "snap",
+      "ok": true,
+      "ms": 1.6686899999999696
+    },
+    {
+      "tool": "VoiceStudio",
+      "fixture": "overlap",
+      "ok": true,
+      "ms": 0.25177300000001424
+    },
+    {
+      "tool": "VoiceStudio",
+      "fixture": "touching",
+      "ok": true,
+      "ms": 0.10535600000002887
+    },
+    {
+      "tool": "OpenSEO",
+      "fixture": "url",
+      "ok": true,
+      "ms": 0.22718600000001743
+    },
+    {
+      "tool": "OpenSEO",
+      "fixture": "missing",
+      "ok": true,
+      "ms": 0.034611999999981435
+    },
+    {
+      "tool": "OpenSEO",
+      "fixture": "unsafe",
+      "ok": true,
+      "ms": 0.044545999999968444
+    },
+    {
+      "tool": "OpenHiggsfield",
+      "fixture": "valid",
+      "ok": true,
+      "ms": 0.1956700000000069
+    },
+    {
+      "tool": "OpenHiggsfield",
+      "fixture": "defaults",
+      "ok": true,
+      "ms": 0.04147100000000137
+    },
+    {
+      "tool": "OpenHiggsfield",
+      "fixture": "reject out of range",
+      "ok": true,
+      "ms": 0.41540400000002364
+    },
+    {
+      "tool": "Cal.diy",
+      "fixture": "start",
+      "ok": true,
+      "ms": 0.20346100000000433
+    },
+    {
+      "tool": "Cal.diy",
+      "fixture": "reverse",
+      "ok": true,
+      "ms": 0.07173600000004399
+    },
+    {
+      "tool": "Cal.diy",
+      "fixture": "reset",
+      "ok": true,
+      "ms": 0.04228299999999763
+    },
+    {
+      "tool": "Chatwoot",
+      "fixture": "scroll normal",
+      "ok": true,
+      "ms": 0.063995000000034
+    },
+    {
+      "tool": "Chatwoot",
+      "fixture": "empty",
+      "ok": true,
+      "ms": 0.12491499999998723
+    },
+    {
+      "tool": "Chatwoot",
+      "fixture": "zero",
+      "ok": true,
+      "ms": 0.017846000000020013
+    },
+    {
+      "tool": "OmniRoute",
+      "fixture": "transient",
+      "ok": true,
+      "ms": 0.0649970000000053
+    },
+    {
+      "tool": "OmniRoute",
+      "fixture": "retry header",
+      "ok": true,
+      "ms": 0.1702020000000175
+    },
+    {
+      "tool": "OmniRoute",
+      "fixture": "backoff cap",
+      "ok": true,
+      "ms": 0.0594380000000001
+    },
+    {
+      "tool": "OpenProject",
+      "fixture": "hours minutes",
+      "ok": true,
+      "ms": 1.0035660000000348
+    },
+    {
+      "tool": "OpenProject",
+      "fixture": "empty",
+      "ok": true,
+      "ms": 0.12294199999996636
+    },
+    {
+      "tool": "OpenProject",
+      "fixture": "decimal",
+      "ok": true,
+      "ms": 0.07889699999998356
+    },
+    {
+      "tool": "VoiceStudio",
+      "fixture": "snap",
+      "ok": true,
+      "ms": 13.80263100000002
+    },
+    {
+      "tool": "VoiceStudio",
+      "fixture": "overlap",
+      "ok": true,
+      "ms": 0.8204650000000129
+    },
+    {
+      "tool": "VoiceStudio",
+      "fixture": "touching",
+      "ok": true,
+      "ms": 0.15697199999999611
+    },
+    {
+      "tool": "OpenSEO",
+      "fixture": "url",
+      "ok": true,
+      "ms": 18.326306999999986
+    },
+    {
+      "tool": "OpenSEO",
+      "fixture": "missing",
+      "ok": true,
+      "ms": 20.25490199999996
+    },
+    {
+      "tool": "OpenSEO",
+      "fixture": "unsafe",
+      "ok": true,
+      "ms": 2.6763910000000806
+    },
+    {
+      "tool": "OpenHiggsfield",
+      "fixture": "valid",
+      "ok": true,
+      "ms": 3.2439620000000104
+    },
+    {
+      "tool": "OpenHiggsfield",
+      "fixture": "defaults",
+      "ok": true,
+      "ms": 0.10974199999998291
+    },
+    {
+      "tool": "OpenHiggsfield",
+      "fixture": "reject out of range",
+      "ok": true,
+      "ms": 2.433922999999936
+    },
+    {
+      "tool": "Cal.diy",
+      "fixture": "start",
+      "ok": true,
+      "ms": 0.8155680000000984
+    },
+    {
+      "tool": "Cal.diy",
+      "fixture": "reverse",
+      "ok": true,
+      "ms": 0.10117000000002463
+    },
+    {
+      "tool": "Cal.diy",
+      "fixture": "reset",
+      "ok": true,
+      "ms": 0.4307380000000194
+    },
+    {
+      "tool": "Chatwoot",
+      "fixture": "scroll normal",
+      "ok": true,
+      "ms": 0.6208589999999958
+    },
+    {
+      "tool": "Chatwoot",
+      "fixture": "empty",
+      "ok": true,
+      "ms": 0.2942960000000312
+    },
+    {
+      "tool": "Chatwoot",
+      "fixture": "zero",
+      "ok": true,
+      "ms": 0.03013500000008662
+    },
+    {
+      "tool": "OmniRoute",
+      "fixture": "transient",
+      "ok": true,
+      "ms": 0.03733599999998205
+    },
+    {
+      "tool": "OmniRoute",
+      "fixture": "retry header",
+      "ok": true,
+      "ms": 2.286104000000023
+    },
+    {
+      "tool": "OmniRoute",
+      "fixture": "backoff cap",
+      "ok": true,
+      "ms": 1.0584170000000768
+    },
+    {
+      "tool": "OpenProject",
+      "fixture": "hours minutes",
+      "ok": true,
+      "ms": 4.004849000000036
+    },
+    {
+      "tool": "OpenProject",
+      "fixture": "empty",
+      "ok": true,
+      "ms": 0.12122999999996864
+    },
+    {
+      "tool": "OpenProject",
+      "fixture": "decimal",
+      "ok": true,
+      "ms": 0.11610200000006898
+    },
+    {
+      "tool": "VoiceStudio",
+      "fixture": "snap",
+      "ok": true,
+      "ms": 3.8886260000000448
+    },
+    {
+      "tool": "VoiceStudio",
+      "fixture": "overlap",
+      "ok": true,
+      "ms": 0.15880600000002687
+    },
+    {
+      "tool": "VoiceStudio",
+      "fixture": "touching",
+      "ok": true,
+      "ms": 0.0560029999999756
+    },
+    {
+      "tool": "OpenSEO",
+      "fixture": "url",
+      "ok": true,
+      "ms": 0.12464399999998932
+    },
+    {
+      "tool": "OpenSEO",
+      "fixture": "missing",
+      "ok": true,
+      "ms": 0.018176999999980126
+    },
+    {
+      "tool": "OpenSEO",
+      "fixture": "unsafe",
+      "ok": true,
+      "ms": 0.028872999999975946
+    },
+    {
+      "tool": "OpenHiggsfield",
+      "fixture": "valid",
+      "ok": true,
+      "ms": 0.09426999999999452
+    },
+    {
+      "tool": "OpenHiggsfield",
+      "fixture": "defaults",
+      "ok": true,
+      "ms": 0.03781599999996388
+    },
+    {
+      "tool": "OpenHiggsfield",
+      "fixture": "reject out of range",
+      "ok": true,
+      "ms": 0.22737599999999247
+    },
+    {
+      "tool": "Cal.diy",
+      "fixture": "start",
+      "ok": true,
+      "ms": 0.04998399999999492
+    },
+    {
+      "tool": "Cal.diy",
+      "fixture": "reverse",
+      "ok": true,
+      "ms": 0.03491100000002234
+    },
+    {
+      "tool": "Cal.diy",
+      "fixture": "reset",
+      "ok": true,
+      "ms": 0.028492000000028384
+    },
+    {
+      "tool": "Chatwoot",
+      "fixture": "scroll normal",
+      "ok": true,
+      "ms": 0.03881699999999455
+    },
+    {
+      "tool": "Chatwoot",
+      "fixture": "empty",
+      "ok": true,
+      "ms": 0.008082000000001699
+    },
+    {
+      "tool": "Chatwoot",
+      "fixture": "zero",
+      "ok": true,
+      "ms": 0.006991000000027725
+    },
+    {
+      "tool": "OmniRoute",
+      "fixture": "transient",
+      "ok": true,
+      "ms": 0.019979999999975462
+    },
+    {
+      "tool": "OmniRoute",
+      "fixture": "retry header",
+      "ok": true,
+      "ms": 0.13855499999999665
+    },
+    {
+      "tool": "OmniRoute",
+      "fixture": "backoff cap",
+      "ok": true,
+      "ms": 0.04491600000000062
+    },
+    {
+      "tool": "OpenProject",
+      "fixture": "hours minutes",
+      "ok": true,
+      "ms": 0.5180070000000114
+    },
+    {
+      "tool": "OpenProject",
+      "fixture": "empty",
+      "ok": true,
+      "ms": 0.07765499999999292
+    },
+    {
+      "tool": "OpenProject",
+      "fixture": "decimal",
+      "ok": true,
+      "ms": 0.04139100000003282
+    }
+  ],
+  "mcp_profile": [
+    "1440 1 ### Result",
+    "true",
+    "true",
+    "``` ms 2801",
+    "1440 2 ### Result",
+    "true",
+    "true",
+    "``` ms 2832",
+    "1440 3 ### Result",
+    "true",
+    "true",
+    "``` ms 2507",
+    "360 1 ### Result",
+    "true",
+    "true",
+    "``` ms 2419",
+    "360 2 ### Result",
+    "true",
+    "true",
+    "``` ms 2734",
+    "360 3 ### Result",
+    "true",
+    "true",
+    "``` ms 2916",
+    "elapsed ms 17106"
+  ],
+  "whispr": [
+    {
+      "file": "whispr.log",
+      "summary": [
+        "ℹ tests 17",
+        "ℹ suites 0",
+        "ℹ pass 17",
+        "ℹ fail 0",
+        "ℹ cancelled 0",
+        "ℹ skipped 0",
+        "ℹ todo 0",
+        "ℹ duration_ms 801.358759"
+      ]
+    },
+    {
+      "file": "whispr-extra.log",
+      "summary": [
+        "ℹ tests 106",
+        "ℹ suites 0",
+        "ℹ pass 104",
+        "ℹ fail 1",
+        "ℹ cancelled 0",
+        "ℹ skipped 1",
+        "ℹ todo 0",
+        "ℹ duration_ms 986.795106"
+      ]
+    },
+    {
+      "file": "whispr-policy-retest.log",
+      "summary": [
+        "ℹ tests 31",
+        "ℹ suites 0",
+        "ℹ pass 31",
+        "ℹ fail 0",
+        "ℹ cancelled 0",
+        "ℹ skipped 0",
+        "ℹ todo 0",
+        "ℹ duration_ms 667.859207"
+      ]
+    }
+  ]
+}
